@@ -6,6 +6,6 @@ export default defineConfig({
   preview: {
     host: true,
     port: 4173,
-    allowedHosts: []
+    allowedHosts: ["teamflow-production-adb8.up.railway.app"]
   }
 })
